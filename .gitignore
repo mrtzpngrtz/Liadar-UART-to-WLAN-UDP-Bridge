@@ -1,0 +1,16 @@
+# WLAN-Zugangsdaten
+firmware/lidar_udp_bridge/secrets.h
+
+# PlatformIO
+.pio/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Einstellungen und Kalibrierung dieses Aufbaus
+pc/lidarwall.json
+pc/lidarwall.background.npy
+pc/*.tmp
