@@ -154,7 +154,11 @@ WLAN auf und ist unter `192.168.4.1` erreichbar.
 
 ## 3. PC-Software
 
-Python 3.10 oder neuer.
+Python 3.10 oder neuer. Am einfachsten: **Doppelklick auf `start.bat`**. Beim ersten Mal
+richtet sie eine eigene Python-Umgebung mit den nötigen Paketen ein, danach startet das
+Programm sofort.
+
+Von Hand geht es so:
 
 ```
 cd pc
